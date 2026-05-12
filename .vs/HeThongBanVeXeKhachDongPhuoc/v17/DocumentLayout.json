@@ -1,0 +1,1617 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|c:\\users\\admin\\downloads\\29_2221004316_nguyen le minh thu_8802\\ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\hethongbanvexekhachdongphuoc\\ve2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:ve2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ve1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:ve1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tracuutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tracuutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tracuuchuyenxeql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tracuuchuyenxeql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tracuuchuyenxenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tracuuchuyenxenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tinhtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tinhtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\thongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:thongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\themtaikhoanmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:themtaikhoanmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\themchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:themchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\taove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:taove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\taobaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:taobaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\suathongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:suathongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\suathongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:suathongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\guiemailcaplaimk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:guiemailcaplaimk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chonghe1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chonghe1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\guiemailcaplaimk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:guiemailcaplaimk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\suathongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:suathongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tracuutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tracuutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\themtaikhoanmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:themtaikhoanmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\thongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:thongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\suathongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:suathongtinchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tracuuchuyenxenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tracuuchuyenxenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tracuuchuyenxeql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tracuuchuyenxeql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\taobaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:taobaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\themchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:themchuyenxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\baocaotheonam.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:baocaotheonam.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\baocaotheongay.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:baocaotheongay.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\baocaotheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:baocaotheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|HeThongBanVeXeKhachDongPhuoc||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\baocaotheothang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:baocaotheothang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\taove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:taove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tinhtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tinhtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\tinhtien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:tinhtien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ve3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:ve3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ve2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:ve2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ve1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:ve1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangnhanvien2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangnhanvien2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquanly8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquanly8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chonghe1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chonghe1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\chucnangquantri3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0E288F62-0F54-4308-9440-B4F59BC83D60}|HeThongBanVeXeKhachDongPhuoc.csproj|solutionrelative:chucnangquantri3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ve2.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Ve2.cs",
+              "RelativeDocumentMoniker": "Ve2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Ve2.cs",
+              "RelativeToolTip": "Ve2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T16:07:19.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ve1.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Ve1.cs",
+              "RelativeDocumentMoniker": "Ve1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Ve1.cs",
+              "RelativeToolTip": "Ve1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T16:07:16.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ThongTinTaiKhoan.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThongTinTaiKhoan.cs",
+              "RelativeDocumentMoniker": "ThongTinTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThongTinTaiKhoan.cs",
+              "RelativeToolTip": "ThongTinTaiKhoan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T10:04:06.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TinhTien.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TinhTien.cs",
+              "RelativeDocumentMoniker": "TinhTien.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TinhTien.cs",
+              "RelativeToolTip": "TinhTien.cs",
+              "ViewState": "AQIAAG8AAAAAAAAAAAAmwHMAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T16:47:22.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TraCuuChuyenXeNV.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeNV.cs",
+              "RelativeDocumentMoniker": "TraCuuChuyenXeNV.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeNV.cs",
+              "RelativeToolTip": "TraCuuChuyenXeNV.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJEAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T15:02:30.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TraCuuChuyenXeQL.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeQL.cs",
+              "RelativeDocumentMoniker": "TraCuuChuyenXeQL.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeQL.cs",
+              "RelativeToolTip": "TraCuuChuyenXeQL.cs",
+              "ViewState": "AQIAAPUAAAAAAAAAAAAAAAQBAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:20:20.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TraCuuTaiKhoan.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuTaiKhoan.cs",
+              "RelativeDocumentMoniker": "TraCuuTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuTaiKhoan.cs",
+              "RelativeToolTip": "TraCuuTaiKhoan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:47:24.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrangChu.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TrangChu.cs",
+              "RelativeDocumentMoniker": "TrangChu.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TrangChu.cs",
+              "RelativeToolTip": "TrangChu.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAA2wBgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T13:19:43.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThongTinChuyenXe.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThongTinChuyenXe.cs",
+              "RelativeDocumentMoniker": "ThongTinChuyenXe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThongTinChuyenXe.cs",
+              "RelativeToolTip": "ThongTinChuyenXe.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T08:53:36.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ThemTaiKhoanMoi.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThemTaiKhoanMoi.cs",
+              "RelativeDocumentMoniker": "ThemTaiKhoanMoi.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThemTaiKhoanMoi.cs",
+              "RelativeToolTip": "ThemTaiKhoanMoi.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAIwBYAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:38:17.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ThemChuyenXe.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThemChuyenXe.cs",
+              "RelativeDocumentMoniker": "ThemChuyenXe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThemChuyenXe.cs",
+              "RelativeToolTip": "ThemChuyenXe.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T08:10:52.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaoVe.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TaoVe.cs",
+              "RelativeDocumentMoniker": "TaoVe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TaoVe.cs",
+              "RelativeToolTip": "TaoVe.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAEwBoAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T17:51:05.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaoBaoCao.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TaoBaoCao.cs",
+              "RelativeDocumentMoniker": "TaoBaoCao.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TaoBaoCao.cs",
+              "RelativeToolTip": "TaoBaoCao.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGgAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:22:41.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SuaThongTinTaiKhoan.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinTaiKhoan.cs",
+              "RelativeDocumentMoniker": "SuaThongTinTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinTaiKhoan.cs",
+              "RelativeToolTip": "SuaThongTinTaiKhoan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T10:10:24.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SuaThongTinChuyenXe.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinChuyenXe.cs",
+              "RelativeDocumentMoniker": "SuaThongTinChuyenXe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinChuyenXe.cs",
+              "RelativeToolTip": "SuaThongTinChuyenXe.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAUwBYAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:14:19.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuenMatKhau.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\QuenMatKhau.cs",
+              "RelativeDocumentMoniker": "QuenMatKhau.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\QuenMatKhau.cs",
+              "RelativeToolTip": "QuenMatKhau.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T13:40:51.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GuiEmailCapLaiMK.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\GuiEmailCapLaiMK.cs",
+              "RelativeDocumentMoniker": "GuiEmailCapLaiMK.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\GuiEmailCapLaiMK.cs",
+              "RelativeToolTip": "GuiEmailCapLaiMK.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAuwCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T10:16:06.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DoiMatKhau.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "DoiMatKhau.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\DoiMatKhau.cs",
+              "RelativeToolTip": "DoiMatKhau.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T13:58:38.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\DangNhap.cs",
+              "RelativeDocumentMoniker": "DangNhap.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\DangNhap.cs",
+              "RelativeToolTip": "DangNhap.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAcwFwAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T13:26:08.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChucNangQuanTri8.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri8.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri8.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri8.cs",
+              "RelativeToolTip": "ChucNangQuanTri8.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:59:40.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChucNangQuanTri7.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri7.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri7.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri7.cs",
+              "RelativeToolTip": "ChucNangQuanTri7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:59:38.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChucNangQuanTri6.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri6.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri6.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri6.cs",
+              "RelativeToolTip": "ChucNangQuanTri6.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:59:37.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChucNangQuanTri5.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri5.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri5.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri5.cs",
+              "RelativeToolTip": "ChucNangQuanTri5.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:59:35.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChucNangQuanTri4.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri4.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri4.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri4.cs",
+              "RelativeToolTip": "ChucNangQuanTri4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:59:34.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ChucNangQuanTri3.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri3.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri3.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri3.cs",
+              "RelativeToolTip": "ChucNangQuanTri3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:59:31.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ChucNangQuanTri1.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri1.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri1.cs",
+              "RelativeToolTip": "ChucNangQuanTri1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:59:27.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ChucNangQuanLy8.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy8.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy8.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy8.cs",
+              "RelativeToolTip": "ChucNangQuanLy8.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:58:23.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ChucNangQuanLy7.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy7.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy7.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy7.cs",
+              "RelativeToolTip": "ChucNangQuanLy7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:58:21.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ChucNangQuanLy5.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy5.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy5.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy5.cs",
+              "RelativeToolTip": "ChucNangQuanLy5.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:58:14.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ChucNangQuanLy4.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy4.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy4.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy4.cs",
+              "RelativeToolTip": "ChucNangQuanLy4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:58:11.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ChucNangQuanTri2.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri2.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri2.cs",
+              "RelativeToolTip": "ChucNangQuanTri2.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAWwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:22:34.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ChucNangQuanLy3.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy3.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy3.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy3.cs",
+              "RelativeToolTip": "ChucNangQuanLy3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T15:58:08.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ChucNangQuanTri.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri.cs",
+              "RelativeToolTip": "ChucNangQuanTri.cs",
+              "ViewState": "AQIAAO8AAAAAAAAAAAAAwP4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T14:13:22.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ChucNangNhanVien6.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien6.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien6.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien6.cs",
+              "RelativeToolTip": "ChucNangNhanVien6.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:05:07.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ChucNangNhanVien8.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien8.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien8.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien8.cs",
+              "RelativeToolTip": "ChucNangNhanVien8.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:05:11.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ChucNangQuanLy6.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy6.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy6.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy6.cs",
+              "RelativeToolTip": "ChucNangQuanLy6.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAIAywBQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:41:54.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ChucNangNhanVien5.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien5.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien5.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien5.cs",
+              "RelativeToolTip": "ChucNangNhanVien5.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:05:05.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ChucNangQuanLy.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy.cs",
+              "RelativeToolTip": "ChucNangQuanLy.cs",
+              "ViewState": "AQIAAOwAAAAAAAAAAAAAwPgAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T14:12:30.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChucNangQuanLy1.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy1.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy1.cs",
+              "RelativeToolTip": "ChucNangQuanLy1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAWwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T15:20:27.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ChucNangQuanLy2.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy2.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy2.cs",
+              "RelativeToolTip": "ChucNangQuanLy2.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAAADcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:41:15.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ChucNangNhanVien4.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien4.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien4.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien4.cs",
+              "RelativeToolTip": "ChucNangNhanVien4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:05:03.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ChucNangNhanVien3.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien3.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien3.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien3.cs",
+              "RelativeToolTip": "ChucNangNhanVien3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:05:01.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ChucNangNhanVien2.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien2.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien2.cs",
+              "RelativeToolTip": "ChucNangNhanVien2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:04:58.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ChucNangNhanVien1.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien1.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien1.cs",
+              "RelativeToolTip": "ChucNangNhanVien1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:04:56.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ChonGhe1.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe1.cs",
+              "RelativeDocumentMoniker": "ChonGhe1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe1.cs",
+              "RelativeToolTip": "ChonGhe1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIwAAACOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T15:12:49.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ChonGhe.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe.cs",
+              "RelativeDocumentMoniker": "ChonGhe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe.cs",
+              "RelativeToolTip": "ChonGhe.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJEAAACNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T15:10:38.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ChucNangNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien.cs",
+              "RelativeToolTip": "ChucNangNhanVien.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAwwKwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T13:48:12.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ChucNangQuanLy.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T15:20:19.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ThongTinTaiKhoan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThongTinTaiKhoan.cs",
+              "RelativeDocumentMoniker": "ThongTinTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThongTinTaiKhoan.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThongTinTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:32:47.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GuiEmailCapLaiMK.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\GuiEmailCapLaiMK.cs",
+              "RelativeDocumentMoniker": "GuiEmailCapLaiMK.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\GuiEmailCapLaiMK.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\GuiEmailCapLaiMK.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:29:29.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ChucNangQuanTri.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:51:16.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SuaThongTinTaiKhoan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinTaiKhoan.cs",
+              "RelativeDocumentMoniker": "SuaThongTinTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinTaiKhoan.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:23:37.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "TraCuuTaiKhoan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuTaiKhoan.cs",
+              "RelativeDocumentMoniker": "TraCuuTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TraCuuTaiKhoan.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TraCuuTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:25:22.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "TrangChu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TrangChu.cs",
+              "RelativeDocumentMoniker": "TrangChu.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TrangChu.cs [Design]",
+              "RelativeToolTip": "TrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:39:52.429Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ThemTaiKhoanMoi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThemTaiKhoanMoi.cs",
+              "RelativeDocumentMoniker": "ThemTaiKhoanMoi.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThemTaiKhoanMoi.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThemTaiKhoanMoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:09:15.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ThongTinChuyenXe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThongTinChuyenXe.cs",
+              "RelativeDocumentMoniker": "ThongTinChuyenXe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThongTinChuyenXe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThongTinChuyenXe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:25:01.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "SuaThongTinChuyenXe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinChuyenXe.cs",
+              "RelativeDocumentMoniker": "SuaThongTinChuyenXe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinChuyenXe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\SuaThongTinChuyenXe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:33:40.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "TraCuuChuyenXeNV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeNV.cs",
+              "RelativeDocumentMoniker": "TraCuuChuyenXeNV.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeNV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T10:51:22.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "TraCuuChuyenXeQL.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeQL.cs",
+              "RelativeDocumentMoniker": "TraCuuChuyenXeQL.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeQL.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TraCuuChuyenXeQL.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:18:05.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "TaoBaoCao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TaoBaoCao.cs",
+              "RelativeDocumentMoniker": "TaoBaoCao.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TaoBaoCao.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TaoBaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T10:51:44.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAYwA8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T17:40:51.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ChucNangQuanLy3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy3.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy3.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy3.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:59:54.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ChucNangQuanLy2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy2.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy2.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:34:55.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ChucNangQuanLy1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy1.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:36:14.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ChucNangQuanTri1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri1.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:02:43.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ChucNangQuanTri2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri2.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri2.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:06:15.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ThemChuyenXe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ThemChuyenXe.cs",
+              "RelativeDocumentMoniker": "ThemChuyenXe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThemChuyenXe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ThemChuyenXe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:02:11.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "DangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\DangNhap.cs",
+              "RelativeDocumentMoniker": "DangNhap.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\DangNhap.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:31:04.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "BaoCaoTheoNgay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoNgay.cs",
+              "RelativeDocumentMoniker": "BaoCaoTheoNgay.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoNgay.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoNgay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T06:58:29.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "BaoCaoTheoNam.rpt",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoNam.rpt",
+              "RelativeDocumentMoniker": "BaoCaoTheoNam.rpt",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoNam.rpt",
+              "RelativeToolTip": "BaoCaoTheoNam.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-04-07T07:27:58.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "BaoCaoTheoNgay.rpt",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoNgay.rpt",
+              "RelativeDocumentMoniker": "BaoCaoTheoNgay.rpt",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoNgay.rpt",
+              "RelativeToolTip": "BaoCaoTheoNgay.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-04-07T06:53:23.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "HeThongBanVeXeKhachDongPhuoc",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\HeThongBanVeXeKhachDongPhuoc.csproj",
+              "RelativeDocumentMoniker": "HeThongBanVeXeKhachDongPhuoc.csproj",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\HeThongBanVeXeKhachDongPhuoc.csproj",
+              "RelativeToolTip": "HeThongBanVeXeKhachDongPhuoc.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-07T07:49:47.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "BaoCaoTheoThang.rpt",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoThang.rpt",
+              "RelativeDocumentMoniker": "BaoCaoTheoThang.rpt",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\BaoCaoTheoThang.rpt",
+              "RelativeToolTip": "BaoCaoTheoThang.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-04-07T07:26:25.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ChucNangNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T17:30:35.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "TaoVe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TaoVe.cs",
+              "RelativeDocumentMoniker": "TaoVe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TaoVe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TaoVe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:49:26.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "TinhTien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TinhTien.cs",
+              "RelativeDocumentMoniker": "TinhTien.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TinhTien.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\TinhTien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:02:25.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "TinhTien.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TinhTien.Designer.cs",
+              "RelativeDocumentMoniker": "TinhTien.Designer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\TinhTien.Designer.cs",
+              "RelativeToolTip": "TinhTien.Designer.cs",
+              "ViewState": "AQIAAJQAAAAAAAAAAAAYwKEAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T17:56:12.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Ve3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Ve3.cs",
+              "RelativeDocumentMoniker": "Ve3.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\HeThongBanVeXeKhachDongPhuoc\\Ve3.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\HeThongBanVeXeKhachDongPhuoc\\Ve3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T05:14:31.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Ve2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Ve2.cs",
+              "RelativeDocumentMoniker": "Ve2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\Ve2.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\Ve2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T05:14:02.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Ve1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\Ve1.cs",
+              "RelativeDocumentMoniker": "Ve1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\Ve1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\Ve1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T05:10:40.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "KetNoi.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\KetNoi.cs",
+              "RelativeDocumentMoniker": "KetNoi.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\KetNoi.cs",
+              "RelativeToolTip": "KetNoi.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAcwF0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T13:16:22.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ChucNangNhanVien1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien1.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:55:53.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "ChucNangQuanTri6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri6.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri6.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri6.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:25:46.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "ChucNangQuanTri5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri5.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri5.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri5.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:21:10.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "ChucNangQuanLy7.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy7.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy7.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy7.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:39:54.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ChucNangQuanLy6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy6.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy6.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy6.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:37:28.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ChucNangQuanLy5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy5.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy5.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy5.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:32:19.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ChucNangQuanLy4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy4.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy4.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy4.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T15:21:55.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ChucNangNhanVien8.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien8.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien8.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien8.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:27:34.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "ChucNangNhanVien6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien6.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien6.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien6.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T17:35:33.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "ChucNangNhanVien5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien5.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien5.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien5.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:47:26.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "ChucNangNhanVien4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien4.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien4.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien4.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:36:28.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "ChucNangNhanVien3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien3.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien3.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien3.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:57:13.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ChucNangNhanVien2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien2.cs",
+              "RelativeDocumentMoniker": "ChucNangNhanVien2.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien2.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangNhanVien2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:57:12.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "ChucNangQuanLy8.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy8.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanLy8.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy8.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanLy8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:44:41.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "ChonGhe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe.cs",
+              "RelativeDocumentMoniker": "ChonGhe.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T17:35:36.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "ChonGhe1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe1.cs",
+              "RelativeDocumentMoniker": "ChonGhe1.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChonGhe1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:46:27.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "DoiMatKhau.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "DoiMatKhau.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\DoiMatKhau.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\DoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:03:56.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "QuenMatKhau.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\QuenMatKhau.cs",
+              "RelativeDocumentMoniker": "QuenMatKhau.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\QuenMatKhau.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\QuenMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:41:11.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "ChucNangQuanTri7.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri7.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri7.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri7.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:27:38.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "ChucNangQuanTri4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri4.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri4.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri4.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:30:51.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "ChucNangQuanTri8.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri8.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri8.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri8.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T14:32:06.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "ChucNangQuanTri3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\29_2221004316_Nguyen Le Minh Thu_8802\\Ch\u01B0\u01A1ng tr\u00ECnh \u1EE9ng d\u1EE5ng\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri3.cs",
+              "RelativeDocumentMoniker": "ChucNangQuanTri3.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri3.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\30_2221004316_NguyenLeMinhThu_8802\\CongCu\\HeThongBanVeXeKhachDongPhuoc\\ChucNangQuanTri3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T13:23:57.251Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0E288F62-0F54-4308-9440-B4F59BC83D60}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>HeThongBanVeXeKhachDongPhuoc</RootNamespace>
+    <AssemblyName>HeThongBanVeXeKhachDongPhuoc</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BaoCaoTheoNam.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BaoCaoTheoNam.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BaoCaoTheoNgay.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BaoCaoTheoNgay.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BaoCaoTheoThang.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BaoCaoTheoThang.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ChonGhe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChonGhe.Designer.cs">
+      <DependentUpon>ChonGhe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChonGhe1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChonGhe1.Designer.cs">
+      <DependentUpon>ChonGhe1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien.Designer.cs">
+      <DependentUpon>ChucNangNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien1.Designer.cs">
+      <DependentUpon>ChucNangNhanVien1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien2.Designer.cs">
+      <DependentUpon>ChucNangNhanVien2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien3.Designer.cs">
+      <DependentUpon>ChucNangNhanVien3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien4.Designer.cs">
+      <DependentUpon>ChucNangNhanVien4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien5.Designer.cs">
+      <DependentUpon>ChucNangNhanVien5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien6.Designer.cs">
+      <DependentUpon>ChucNangNhanVien6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangNhanVien8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangNhanVien8.Designer.cs">
+      <DependentUpon>ChucNangNhanVien8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy.Designer.cs">
+      <DependentUpon>ChucNangQuanLy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy1.Designer.cs">
+      <DependentUpon>ChucNangQuanLy1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy2.Designer.cs">
+      <DependentUpon>ChucNangQuanLy2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy3.Designer.cs">
+      <DependentUpon>ChucNangQuanLy3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy4.Designer.cs">
+      <DependentUpon>ChucNangQuanLy4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy5.Designer.cs">
+      <DependentUpon>ChucNangQuanLy5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy6.Designer.cs">
+      <DependentUpon>ChucNangQuanLy6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy7.Designer.cs">
+      <DependentUpon>ChucNangQuanLy7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanLy8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanLy8.Designer.cs">
+      <DependentUpon>ChucNangQuanLy8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri.Designer.cs">
+      <DependentUpon>ChucNangQuanTri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri1.Designer.cs">
+      <DependentUpon>ChucNangQuanTri1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri2.Designer.cs">
+      <DependentUpon>ChucNangQuanTri2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri3.Designer.cs">
+      <DependentUpon>ChucNangQuanTri3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri4.Designer.cs">
+      <DependentUpon>ChucNangQuanTri4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri5.Designer.cs">
+      <DependentUpon>ChucNangQuanTri5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri6.Designer.cs">
+      <DependentUpon>ChucNangQuanTri6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri7.Designer.cs">
+      <DependentUpon>ChucNangQuanTri7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChucNangQuanTri8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChucNangQuanTri8.Designer.cs">
+      <DependentUpon>ChucNangQuanTri8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DangNhap.Designer.cs">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DoiMatKhau.Designer.cs">
+      <DependentUpon>DoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GuiEmailCapLaiMK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GuiEmailCapLaiMK.Designer.cs">
+      <DependentUpon>GuiEmailCapLaiMK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KetNoi.cs" />
+    <Compile Include="QuenMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuenMatKhau.Designer.cs">
+      <DependentUpon>QuenMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SuaThongTinChuyenXe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SuaThongTinChuyenXe.Designer.cs">
+      <DependentUpon>SuaThongTinChuyenXe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SuaThongTinTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SuaThongTinTaiKhoan.Designer.cs">
+      <DependentUpon>SuaThongTinTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TaoBaoCao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaoBaoCao.Designer.cs">
+      <DependentUpon>TaoBaoCao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TaoVe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaoVe.Designer.cs">
+      <DependentUpon>TaoVe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThemChuyenXe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThemChuyenXe.Designer.cs">
+      <DependentUpon>ThemChuyenXe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThemTaiKhoanMoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThemTaiKhoanMoi.Designer.cs">
+      <DependentUpon>ThemTaiKhoanMoi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongTinChuyenXe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThongTinChuyenXe.Designer.cs">
+      <DependentUpon>ThongTinChuyenXe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongTinTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThongTinTaiKhoan.Designer.cs">
+      <DependentUpon>ThongTinTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TinhTien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TinhTien.Designer.cs">
+      <DependentUpon>TinhTien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TraCuuChuyenXeQL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TraCuuChuyenXeQL.Designer.cs">
+      <DependentUpon>TraCuuChuyenXeQL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TraCuuChuyenXeNV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TraCuuChuyenXeNV.Designer.cs">
+      <DependentUpon>TraCuuChuyenXeNV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TraCuuTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TraCuuTaiKhoan.Designer.cs">
+      <DependentUpon>TraCuuTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TrangChu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TrangChu.Designer.cs">
+      <DependentUpon>TrangChu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Ve1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ve1.Designer.cs">
+      <DependentUpon>Ve1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ve2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ve2.Designer.cs">
+      <DependentUpon>Ve2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ve3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ve3.Designer.cs">
+      <DependentUpon>Ve3.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BaoCaoTheoNam.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BaoCaoTheoNam.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BaoCaoTheoNgay.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BaoCaoTheoNgay.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BaoCaoTheoThang.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BaoCaoTheoThang.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChonGhe.resx">
+      <DependentUpon>ChonGhe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChonGhe1.resx">
+      <DependentUpon>ChonGhe1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien.resx">
+      <DependentUpon>ChucNangNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien1.resx">
+      <DependentUpon>ChucNangNhanVien1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien2.resx">
+      <DependentUpon>ChucNangNhanVien2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien3.resx">
+      <DependentUpon>ChucNangNhanVien3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien4.resx">
+      <DependentUpon>ChucNangNhanVien4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien5.resx">
+      <DependentUpon>ChucNangNhanVien5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien6.resx">
+      <DependentUpon>ChucNangNhanVien6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangNhanVien8.resx">
+      <DependentUpon>ChucNangNhanVien8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy.resx">
+      <DependentUpon>ChucNangQuanLy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy1.resx">
+      <DependentUpon>ChucNangQuanLy1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy2.resx">
+      <DependentUpon>ChucNangQuanLy2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy3.resx">
+      <DependentUpon>ChucNangQuanLy3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy4.resx">
+      <DependentUpon>ChucNangQuanLy4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy5.resx">
+      <DependentUpon>ChucNangQuanLy5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy6.resx">
+      <DependentUpon>ChucNangQuanLy6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy7.resx">
+      <DependentUpon>ChucNangQuanLy7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanLy8.resx">
+      <DependentUpon>ChucNangQuanLy8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri.resx">
+      <DependentUpon>ChucNangQuanTri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri1.resx">
+      <DependentUpon>ChucNangQuanTri1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri2.resx">
+      <DependentUpon>ChucNangQuanTri2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri3.resx">
+      <DependentUpon>ChucNangQuanTri3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri4.resx">
+      <DependentUpon>ChucNangQuanTri4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri5.resx">
+      <DependentUpon>ChucNangQuanTri5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri6.resx">
+      <DependentUpon>ChucNangQuanTri6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri7.resx">
+      <DependentUpon>ChucNangQuanTri7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChucNangQuanTri8.resx">
+      <DependentUpon>ChucNangQuanTri8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DangNhap.resx">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DoiMatKhau.resx">
+      <DependentUpon>DoiMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GuiEmailCapLaiMK.resx">
+      <DependentUpon>GuiEmailCapLaiMK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="QuenMatKhau.resx">
+      <DependentUpon>QuenMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SuaThongTinChuyenXe.resx">
+      <DependentUpon>SuaThongTinChuyenXe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SuaThongTinTaiKhoan.resx">
+      <DependentUpon>SuaThongTinTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaoBaoCao.resx">
+      <DependentUpon>TaoBaoCao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaoVe.resx">
+      <DependentUpon>TaoVe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThemChuyenXe.resx">
+      <DependentUpon>ThemChuyenXe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThemTaiKhoanMoi.resx">
+      <DependentUpon>ThemTaiKhoanMoi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongTinChuyenXe.resx">
+      <DependentUpon>ThongTinChuyenXe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongTinTaiKhoan.resx">
+      <DependentUpon>ThongTinTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TinhTien.resx">
+      <DependentUpon>TinhTien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TraCuuChuyenXeQL.resx">
+      <DependentUpon>TraCuuChuyenXeQL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TraCuuChuyenXeNV.resx">
+      <DependentUpon>TraCuuChuyenXeNV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TraCuuTaiKhoan.resx">
+      <DependentUpon>TraCuuTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TrangChu.resx">
+      <DependentUpon>TrangChu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ve1.resx">
+      <DependentUpon>Ve1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ve2.resx">
+      <DependentUpon>Ve2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ve3.resx">
+      <DependentUpon>Ve3.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DongPhuoc.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-arrow-left-vector-icon-png-image_1027769-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
